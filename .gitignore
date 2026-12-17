@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+.expo/
+.vercel/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

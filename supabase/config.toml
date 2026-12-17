@@ -1,0 +1,4 @@
+project_id = "bywphfnpvskqydigofth"
+
+[functions.gemini-live]
+verify_jwt = false

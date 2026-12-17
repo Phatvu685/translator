@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "AI Voice Translator",
+    "slug": "ai-voice-translator",
+    "scheme": "aivoicetranslator",
+    "version": "2.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": false,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "Ứng dụng cần microphone để nghe và phiên dịch hội thoại hai chiều.",
+        "UIBackgroundModes": [
+          "audio"
+        ]
+      }
+    },
+    "android": {
+      "permissions": [
+        "RECORD_AUDIO",
+        "MODIFY_AUDIO_SETTINGS",
+        "BLUETOOTH_CONNECT"
+      ],
+      "package": "com.example.aivoicetranslator"
+    },
+    "plugins": [
+      "expo-router",
+      "@config-plugins/react-native-webrtc"
+    ]
+  }
+}
