@@ -2,7 +2,7 @@ import {
   buildInterpreterInstructions,
   languageNames,
   supportedLanguages,
-} from "./_gemini.js";
+} from "../_gemini.js";
 
 export default async function handler(req: any, res: any) {
   if (req.method !== "POST") {
