@@ -2,8 +2,9 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "services": {
     "web": {
-      "root": "web/",
-      "framework": "vite"
+      "root": "web",
+      "framework": "vite",
+      "routePrefix": "/"
     }
   }
 }
